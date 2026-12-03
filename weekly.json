@@ -1,28 +1,20 @@
 {
-  "fetched_at_utc": "2026-12-02T03:12:03+00:00",
+  "fetched_at_utc": "2026-12-03T02:46:21+00:00",
   "source_last_crawled_at": "2026-11-25T10:24:48.000Z",
   "weekly_highest_level_runs": [],
   "previous_weekly_highest_level_runs": [],
   "affixes": {
     "region": "eu",
-    "title": "Xal'atath's Bargain: Devour, Fortified, Tyrannical, Xal'atath's Guile",
-    "leaderboard_url": "https://raiderio.com/mythic-plus-affix-rankings/season-mn-2/all/eu/leaderboards-strict/xalataths-bargain-devour-fortified-tyrannical-xalataths-guile",
+    "title": "Xal'atath's Bargain: Ascendant, Tyrannical, Fortified, Xal'atath's Guile",
+    "leaderboard_url": "https://raiderio.com/mythic-plus-affix-rankings/season-mn-2/all/eu/leaderboards-strict/xalataths-bargain-ascendant-tyrannical-fortified-xalataths-guile",
     "affix_details": [
       {
-        "id": 160,
-        "name": "Xal'atath's Bargain: Devour",
-        "description": "While in combat, Xal'atath tears open rifts that devour the essence of players.",
-        "icon": "inv_ability_voidweaverpriest_entropicrift",
-        "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/inv_ability_voidweaverpriest_entropicrift.jpg",
-        "wowhead_url": "https://wowhead.com/affix=160"
-      },
-      {
-        "id": 10,
-        "name": "Fortified",
-        "description": "Non-boss enemies have 20% more health and inflict up to 20% increased damage.",
-        "icon": "ability_toughness",
-        "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_toughness.jpg",
-        "wowhead_url": "https://wowhead.com/affix=10"
+        "id": 148,
+        "name": "Xal'atath's Bargain: Ascendant",
+        "description": "While in combat, Xal'atath rains down orbs of cosmic energy that empower enemies or players.",
+        "icon": "inv_nullstone_cosmicvoid",
+        "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/inv_nullstone_cosmicvoid.jpg",
+        "wowhead_url": "https://wowhead.com/affix=148"
       },
       {
         "id": 9,
@@ -31,6 +23,14 @@
         "icon": "achievement_boss_archaedas",
         "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/achievement_boss_archaedas.jpg",
         "wowhead_url": "https://wowhead.com/affix=9"
+      },
+      {
+        "id": 10,
+        "name": "Fortified",
+        "description": "Non-boss enemies have 20% more health and inflict up to 20% increased damage.",
+        "icon": "ability_toughness",
+        "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_toughness.jpg",
+        "wowhead_url": "https://wowhead.com/affix=10"
       },
       {
         "id": 147,
