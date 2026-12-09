@@ -1,28 +1,20 @@
 {
-  "fetched_at_utc": "2026-12-08T18:52:34+00:00",
+  "fetched_at_utc": "2026-12-09T05:57:08+00:00",
   "source_last_crawled_at": "2026-11-25T10:24:48.000Z",
   "weekly_highest_level_runs": [],
   "previous_weekly_highest_level_runs": [],
   "affixes": {
     "region": "eu",
-    "title": "Xal'atath's Bargain: Ascendant, Tyrannical, Fortified, Xal'atath's Guile",
-    "leaderboard_url": "https://raiderio.com/mythic-plus-affix-rankings/season-mn-2/all/eu/leaderboards-strict/xalataths-bargain-ascendant-tyrannical-fortified-xalataths-guile",
+    "title": "Xal'atath's Bargain: Pulsar, Fortified, Tyrannical, Xal'atath's Guile",
+    "leaderboard_url": "https://raiderio.com/mythic-plus-affix-rankings/season-mn-2/all/eu/leaderboards-strict/xalataths-bargain-pulsar-fortified-tyrannical-xalataths-guile",
     "affix_details": [
       {
-        "id": 148,
-        "name": "Xal'atath's Bargain: Ascendant",
-        "description": "While in combat, Xal'atath rains down orbs of cosmic energy that empower enemies or players.",
-        "icon": "inv_nullstone_cosmicvoid",
-        "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/inv_nullstone_cosmicvoid.jpg",
-        "wowhead_url": "https://wowhead.com/affix=148"
-      },
-      {
-        "id": 9,
-        "name": "Tyrannical",
-        "description": "Bosses have 25% more health. Bosses and their minions inflict up to 15% increased damage.",
-        "icon": "achievement_boss_archaedas",
-        "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/achievement_boss_archaedas.jpg",
-        "wowhead_url": "https://wowhead.com/affix=9"
+        "id": 162,
+        "name": "Xal'atath's Bargain: Pulsar",
+        "description": "While in combat, Xal'atath summons pulsars that orbit players.",
+        "icon": "inv_cosmicvoid_nova",
+        "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/inv_cosmicvoid_nova.jpg",
+        "wowhead_url": "https://wowhead.com/affix=162"
       },
       {
         "id": 10,
@@ -31,6 +23,14 @@
         "icon": "ability_toughness",
         "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_toughness.jpg",
         "wowhead_url": "https://wowhead.com/affix=10"
+      },
+      {
+        "id": 9,
+        "name": "Tyrannical",
+        "description": "Bosses have 25% more health. Bosses and their minions inflict up to 15% increased damage.",
+        "icon": "achievement_boss_archaedas",
+        "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/achievement_boss_archaedas.jpg",
+        "wowhead_url": "https://wowhead.com/affix=9"
       },
       {
         "id": 147,
