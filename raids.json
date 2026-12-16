@@ -2,6 +2,14 @@
   "source_last_crawled_at": "2026-11-25T10:24:48.000Z",
   "available": true,
   "raid_progression": {
+    "the-gearhold": {
+      "summary": "",
+      "expansion_id": 11,
+      "total_bosses": 1,
+      "normal_bosses_killed": 0,
+      "heroic_bosses_killed": 0,
+      "mythic_bosses_killed": 0
+    },
     "the-worldcore": {
       "summary": "",
       "expansion_id": 11,
