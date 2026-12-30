@@ -1,6 +1,6 @@
 {
   "source_last_crawled_at": "2026-11-25T10:24:48.000Z",
-  "fetched_at_utc": "2026-12-29T23:48:50+00:00",
+  "fetched_at_utc": "2026-12-30T06:55:39+00:00",
   "season": "season-mn-2",
   "score": 2536.6,
   "routes": [
@@ -1025,14 +1025,14 @@
   "previous_weekly_highest_level_runs": [],
   "ranks": {
     "overall": {
-      "world": 1839385,
-      "region": 559327,
-      "realm": 20856
+      "world": 1839963,
+      "region": 559437,
+      "realm": 20859
     },
     "class": {
-      "world": 205371,
-      "region": 64165,
-      "realm": 2105
+      "world": 205427,
+      "region": 64173,
+      "realm": 2106
     },
     "healer": {
       "world": 0,
@@ -1045,14 +1045,14 @@
       "realm": 0
     },
     "dps": {
-      "world": 1147270,
-      "region": 345865,
-      "realm": 12832
+      "world": 1147666,
+      "region": 345939,
+      "realm": 12834
     },
     "class_dps": {
-      "world": 118333,
-      "region": 37902,
-      "realm": 1169
+      "world": 118380,
+      "region": 37913,
+      "realm": 1170
     },
     "spec_262": {
       "world": 0,
@@ -1060,8 +1060,8 @@
       "realm": 0
     },
     "spec_263": {
-      "world": 19218,
-      "region": 8373,
+      "world": 19231,
+      "region": 8378,
       "realm": 243
     },
     "spec_264": {
