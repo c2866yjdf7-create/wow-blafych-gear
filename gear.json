@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-31T17:24:07+00:00",
+  "fetched_at_utc": "2026-12-31T23:46:20+00:00",
   "source_last_crawled_at": "2026-11-25T10:24:48.000Z",
   "source_api_url": "https://raider.io/api/v1/characters/profile?region=eu&realm=gordunni&name=%D0%91%D0%BB%D0%B0%D1%84%D1%8B%D1%87&fields=gear%2Ctalents%2Craid_progression%2Cmythic_plus_scores_by_season%3Acurrent%2Cmythic_plus_best_runs%3Aall%2Cmythic_plus_recent_runs%2Cmythic_plus_weekly_highest_level_runs%2Cmythic_plus_previous_weekly_highest_level_runs%2Cmythic_plus_ranks",
   "character": {
@@ -1650,13 +1650,13 @@
     "previous_weekly_highest_level_runs": [],
     "ranks": {
       "overall": {
-        "world": 1844465,
-        "region": 560754,
-        "realm": 20902
+        "world": 1845084,
+        "region": 560962,
+        "realm": 20908
       },
       "class": {
-        "world": 205843,
-        "region": 64325,
+        "world": 205890,
+        "region": 64341,
         "realm": 2109
       },
       "healer": {
@@ -1670,13 +1670,13 @@
         "realm": 0
       },
       "dps": {
-        "world": 1150583,
-        "region": 346764,
-        "realm": 12858
+        "world": 1151012,
+        "region": 346895,
+        "realm": 12860
       },
       "class_dps": {
-        "world": 118664,
-        "region": 38010,
+        "world": 118706,
+        "region": 38023,
         "realm": 1172
       },
       "spec_262": {
@@ -1685,9 +1685,9 @@
         "realm": 0
       },
       "spec_263": {
-        "world": 19330,
-        "region": 8416,
-        "realm": 244
+        "world": 19336,
+        "region": 8419,
+        "realm": 245
       },
       "spec_264": {
         "world": 0,
